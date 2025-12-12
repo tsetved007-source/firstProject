@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Prod-01",
+        "cpu": 92,
+        "memory": 85
+    },
+    {
+        "name": "Prod-02",
+        "cpu": 60,
+        "memory": 50
+    }
+]
